@@ -6,6 +6,7 @@ organization: "Honey House"
 brand_kit: "Honey-House/Honey-House-Branding-Marketing"
 platform: worker
 ui: desktop-admin
+access: cloudflare-access
 api: false
 mcp: false
 docs:
