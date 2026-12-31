@@ -1,8 +1,9 @@
-# Advisory while rolling out. Remove --warn-only to make findings fail the run.
+# Advisory, and only once a week: GitHub bills a whole minute for each run. AI tools run the same check on the computer before they finish.
 name: ghobs-check
 on:
-  push:
-    branches: [main]
+  schedule:
+    - cron: "23 13 * * 1"
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
