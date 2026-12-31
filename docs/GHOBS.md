@@ -1,5 +1,7 @@
 # Good Heart Open Build Standard
 
+> **Since 2026-12-30 GHOBS is a reference, not a gate.** The check script, the sync and their workflows are gone from this repo. Skip any step below that mentions them. The project notes still apply.
+
 This repository uses GHOBS `ghobs/v1`, pinned to version `0.1.12` (standard commit `a57a4fabd02cda61dcd286b2491470d58ac97207`). The app manifest is [app.yml](../app.yml); the managed instructions and project entry point are in [AGENTS.md](../AGENTS.md).
 
 ## Scope
